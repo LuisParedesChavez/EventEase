@@ -1,0 +1,55 @@
+/* layout */
+body{
+  font-family: Arial, sans-serif;
+  background:#f9f9f9;
+  margin:0;
+  padding:30px;
+  color:#333;
+}
+#app{
+  max-width:600px;
+  margin:auto;
+  background:#fff;
+  padding:25px;
+  border-radius:12px;
+  box-shadow:0 0 10px rgba(0,0,0,.1);
+}
+
+/* headings */
+h1{color:#3366cc;text-align:center}
+h2{color:#444;margin-top:40px}
+
+/* forms & controls */
+form{
+  display:flex;
+  flex-direction:column;
+  max-width:300px;
+  gap:10px;
+  margin:10px auto;
+}
+input,select,button{
+  padding:10px;
+  font-size:16px;
+  border:1px solid #ccc;
+  border-radius:6px;
+}
+button{
+  background:#3366cc;
+  color:#fff;
+  cursor:pointer;
+  transition:background-color .2s;
+}
+button:hover{background:#224a9e}
+
+/* lists */
+ul{padding-left:20px}
+li{margin-bottom:10px}
+
+/* util */
+.hidden{display:none!important}
+
+/* map */
+#map{
+  height:400px;
+  border:1px solid #ccc;
+}
